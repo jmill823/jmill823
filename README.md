@@ -2,7 +2,7 @@
 
 **Senior Product Manager · PropTech & AI Products · Former Head of Product / COO, Deepblocks (0→100+ clients)**
 
-I scaled Deepblocks from 0 → 100+ B2B clients in 10 months as Head of Product / COO. Since 2024 I've been the sole builder and operator of two live products with Claude Code as the only engineer — a distressed-property intelligence system and a sports office-pool platform with real commissioners — and of the verification discipline that keeps AI-built software honest. I'm non-technical: the agents do the engineering; I do the calibration, the review gates, and the catches.
+I scaled Deepblocks from 0 → 100+ clients in 10 months as Head of Product / COO. Since 2024 I've been the sole builder and operator of two live products with Claude Code as the only engineer — a distressed-property intelligence system and a sports office-pool platform with real commissioners — and of the verification discipline that keeps AI-built software honest. I'm non-technical: the agents do the engineering; I do the calibration, the review gates, and the catches.
 
 ---
 
