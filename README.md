@@ -18,6 +18,8 @@ I ship agent-built data products in real estate and sports.
 - Scoring changes are replayed against real past results before release: 59 pool-weeks, zero differences.
 - Pass bars are set before a test runs. One test passed 3 of 4 conditions and I still failed it.
 
+The long version, with a dated source for every number: [how-i-build](https://github.com/jmill823/how-i-build).
+
 ## Before this
 
 Head of Product & Operations (COO) at Deepblocks, an AI real estate platform. Led the pivot from consumers to businesses: 0 to 100+ clients in 10 months, and built the data team from 1 to 12.
